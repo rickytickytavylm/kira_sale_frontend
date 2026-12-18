@@ -549,7 +549,7 @@
   const TRAFFIC_KEY = "kira_sale_traffic_source";
   const GUIDE_TOKENS = new Set(["web", "webinar", "wb", "guide", "gid", "pdf"]);
   const WEBINAR_INTRO =
-    "Регистрация на вебинар «Как победить зависимость»\n\n" +
+    "Регистрация на вебинар «Как перестать повторять сценарии зависимости и начать менять свою жизнь?»\n\n" +
     "24 декабря в 19:00 его проведут Кирилл Богомолов и Юлия Блинова, " +
     "психологи онлайн-школы доктора Шурова.\n\n" +
     "Разберём знакомое обещание «в следующий раз всё будет иначе»: " +
@@ -1093,7 +1093,7 @@
   }
 
   function greetGuide() {
-    const image = "/webinar_24_dec.jpg";
+    const image = "/webinar_24_dec.jpg?v=2";
     addMessage("kira", WEBINAR_INTRO, { image });
     curMsgs().push({ role: "assistant", content: WEBINAR_INTRO, image });
     saveChats();

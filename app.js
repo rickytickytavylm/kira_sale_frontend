@@ -1115,7 +1115,15 @@
   }
 
   // Ввод
-  function autoGrow() { input.style.height = "auto"; input.style.height = Math.min(input.scrollHeight, 168) + "px"; sendBtn.disabled = busy || !input.value.trim(); }
+  function autoGrow() {
+    const empty = !input.value;
+    input.style.height = "auto";
+    const next = empty ? 0 : Math.min(input.scrollHeight, 168);
+    input.style.height = empty ? "" : next + "px";
+    const inner = input.parentElement;
+    if (inner) inner.classList.toggle("is-tall", !empty && next > 40);
+    sendBtn.disabled = busy || !input.value.trim();
+  }
   input.addEventListener("input", autoGrow);
   // Enter / «Ввод» — новый абзац. Отправка только кнопкой ✈ (на мобиле Enter раньше слал сообщение).
   sendBtn.addEventListener("click", submit);
@@ -1507,9 +1515,8 @@
   }
   function setBusy(v) { busy = v; sendBtn.disabled = v || !input.value.trim(); }
 
-  // Кнопка «Оставить номер» — запасной путь рядом с чатом (телефон + согласие → amo).
-  // Важно: syncLeadBtn вызывается из applyLang ещё до этого блока —
-  // поэтому только $("#…"), без const leadOpen (иначе TDZ и мёртвый весь app.js).
+  // Иконка телефона в шапке открывает ту же форму. syncLeadBtn зовётся из applyLang
+  // раньше этого блока — без const leadOpen, иначе TDZ и мёртвый весь app.js.
   function syncLeadBtn() {
     const btn = $("#leadOpen");
     if (btn) btn.hidden = false;

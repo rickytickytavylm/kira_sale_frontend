@@ -545,25 +545,20 @@
   const DEVICE = deviceId();
 
   // Источник трафика: ?src=vk или ?utm_source=vk — first-touch в localStorage.
-  // Хвост guide/web/webinar — старые ссылки на эфир: как в Telegram, говорим, что он прошёл, и даём выбор.
+  // Хвост guide/web/webinar — регистрация на эфир. Текст должен совпадать с webinar.js.
   const TRAFFIC_KEY = "kira_sale_traffic_source";
   const GUIDE_TOKENS = new Set(["web", "webinar", "wb", "guide", "gid", "pdf"]);
-  // Сервер узнаёт это сообщение по фразе «регистрация на него закрыта» (webinar.js).
-  const WEBINAR_OVER =
-    "Здравствуйте. Я Кира, ИИ-ассистентка школы доктора Шурова.\n\n" +
-    "Вебинар «Как лечить зависимость» прошёл 4 октября, регистрация на него закрыта.\n\n" +
-    "Но с вашим вопросом не нужно ждать следующего эфира. Выберите, как удобнее:\n\n" +
-    "1 — поговорить со мной. Напишите, что происходит — с вами или с близким, " +
-    "и я разберу вашу ситуацию.\n" +
-    "2 — связаться с менеджером школы. Он ответит на вопросы и поможет " +
-    "подобрать формат помощи.\n\n" +
-    "Напишите 1 или 2 — или сразу расскажите, что случилось.";
-  const GUIDE_CHIPS = [
-    { text: "Поговорить с Кирой", action: "chat" },
-    { text: "Связаться с менеджером", action: "manager" },
-  ];
-  const GUIDE_PDF_NAME =
-    "7 причин, которые удерживают нас в отношениях, где нам плохо.pdf";
+  const WEBINAR_INTRO =
+    "Регистрация на вебинар «Как победить зависимость»\n\n" +
+    "24 декабря в 19:00 его проведут Кирилл Богомолов и Юлия Блинова, " +
+    "психологи онлайн-школы доктора Шурова.\n\n" +
+    "Разберём знакомое обещание «в следующий раз всё будет иначе»: " +
+    "что делать, если это про вас, и как говорить с близким, если это про него.\n\n" +
+    "Чтобы я зарегистрировала вас и прислала персональную ссылку, " +
+    "напишите имя, e-mail и номер телефона.\n\n" +
+    "Начнём с имени. Как к вам обращаться?";
+  const WEBINAR_WHO = "Для кого вы пришли на вебинар?";
+  const GUIDE_PDF_NAME = "Как уговорить зависимого на лечение.pdf";
   function isGuideSource(raw) {
     const s = String(raw || "").trim().toLowerCase().replace(/[^a-z0-9_-]+/g, "_").replace(/^[_-]+|[_-]+$/g, "");
     if (!s) return false;
@@ -1051,17 +1046,14 @@
     const hasUser = msgs.some((m) => m.role === "user");
     if (curChat() && curChat().guide) {
       const last = msgs[msgs.length - 1];
-      if (hasUser || !last || last.content !== WEBINAR_OVER) {
+      if (!last || last.role !== "assistant" || !String(last.content || "").includes(WEBINAR_WHO)) {
         chipsEl.style.display = "none"; chipsEl.innerHTML = ""; return;
       }
-      chipsEl.innerHTML = GUIDE_CHIPS.map((c) => {
-        return `<button type="button" class="chip" data-guide="${c.action}">${esc(c.text)}</button>`;
+      chipsEl.innerHTML = ["Для себя", "Для близкого"].map((label) => {
+        return `<button type="button" class="chip">${esc(label)}</button>`;
       }).join("");
       chipsEl.style.display = "flex";
-      chipsEl.querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => {
-        if (c.dataset.guide === "manager") openLead();
-        else submit(c.textContent);
-      }));
+      chipsEl.querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => submit(c.textContent)));
       return;
     }
     if (hasUser) { chipsEl.style.display = "none"; chipsEl.innerHTML = ""; return; }
@@ -1101,8 +1093,9 @@
   }
 
   function greetGuide() {
-    addMessage("kira", WEBINAR_OVER);
-    curMsgs().push({ role: "assistant", content: WEBINAR_OVER });
+    const image = "/webinar_24_dec.jpg";
+    addMessage("kira", WEBINAR_INTRO, { image });
+    curMsgs().push({ role: "assistant", content: WEBINAR_INTRO, image });
     saveChats();
     pingWebinarOpen();
   }
@@ -1340,7 +1333,7 @@
   function isGuidePdfUrl(url) {
     try {
       const u = new URL(url, location.origin);
-      return /\/guide\.pdf$/i.test(u.pathname || "");
+      return /\/guide(?:_lechenie)?\.pdf$/i.test(u.pathname || "");
     } catch {
       return false;
     }

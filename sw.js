@@ -1,11 +1,11 @@
 /* Kira Sale PWA — лёгкий shell + сеть для HTML/JS */
-const CACHE = "kira-sale-v39";
+const CACHE = "kira-sale-v40";
 const SHELL = [
   "/manifest.webmanifest",
   "/styles.css?v=23",
   "/config.js?v=3",
   "/products.js?v=10",
-  "/app.js?v=45",
+  "/app.js?v=46",
   "/logo_nav.webp",
 ];
 

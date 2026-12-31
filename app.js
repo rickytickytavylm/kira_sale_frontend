@@ -1616,7 +1616,7 @@
     if (legalLoadPromise) return legalLoadPromise;
     legalLoadPromise = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = "/legal.js?v=2";
+      s.src = "/legal.js?v=3";
       s.async = true;
       s.onload = () => resolve(legalPack());
       s.onerror = () => reject(new Error("legal_load"));
@@ -1692,6 +1692,7 @@
   };
   // Ссылка с хвостом guide — сразу в чат, без онбординга (как /start guide в Telegram).
   const footerHash = (location.hash || "") === "#footer";
+  const legalHashOpen = /^#legal-([a-z]+)$/.test(location.hash || "");
   if (GUIDE_CLICK) {
     try {
       if (!profile) profile = { who: "self", category: "addiction", concern: null, name: "" };
@@ -1700,7 +1701,7 @@
     } catch (err) {
       console.error("guide entry", err);
     }
-  } else if (!footerHash && (chats.length || profile)) {
+  } else if (!footerHash && !legalHashOpen && (chats.length || profile)) {
     openChat(false);
   }
   const hashMatch = /^#legal-([a-z]+)$/.exec(location.hash || "");

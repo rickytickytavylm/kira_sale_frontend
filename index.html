@@ -48,7 +48,7 @@
 
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
   <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=22" />
+  <link rel="stylesheet" href="/styles.css?v=23" />
 </head>
 <body>
   <!-- ═══════════ ФОНОВАЯ АТМОСФЕРА ═══════════ -->
@@ -180,14 +180,18 @@
     </section>
 
     <!-- ═══════════ ФУТЕР ═══════════ -->
-    <footer class="footer">
+    <footer class="footer" id="footer">
       <div class="footer-links">
-        <a href="#legal-privacy" data-legal="privacy" data-i18n="footer.privacy">Политика конфиденциальности</a>
-        <a href="#legal-terms" data-legal="terms" data-i18n="footer.terms">Пользовательское соглашение</a>
-        <a href="#legal-consent" data-legal="consent" data-i18n="footer.consent">Согласие на обработку персональных данных</a>
-        <a href="#legal-legal" data-legal="legal" data-i18n="footer.legal">Юридическая информация</a>
-        <a href="#legal-contacts" data-legal="contacts" data-i18n="footer.contacts">Контакты</a>
-        <a href="#legal-disclaimer" data-legal="disclaimer" data-i18n="footer.disclaimer">Медицинский дисклеймер</a>
+        <a href="/docs/privacy.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.privacy">Политика конфиденциальности</a>
+        <a href="/docs/offer.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.offer">Публичная оферта</a>
+        <a href="/docs/consent.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.consent">Согласие на обработку персональных данных</a>
+        <a href="/docs/consent-third-parties.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.consent3">Согласие на передачу персональных данных третьим лицам</a>
+        <a href="/docs/mailing.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.mailing">Согласие на рекламную рассылку</a>
+      </div>
+      <div class="footer-req">
+        <p>ИП Сильченко Алексей Александрович</p>
+        <p>ИНН 503241255942</p>
+        <p>ОГРНИП 325774600322210</p>
       </div>
       <p class="footer-sos" data-i18n="footer.sos">Экстренная помощь: <b>112</b> или <b>103</b></p>
       <p class="footer-copy" data-i18n="footer.copy">© Онлайн-школа доктора Шурова</p>
@@ -368,7 +372,7 @@
 
   <script src="/config.js?v=3" defer></script>
   <script src="/products.js?v=11" defer></script>
-  <script src="/app.js?v=44" defer></script>
+  <script src="/app.js?v=45" defer></script>
   <script>
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {

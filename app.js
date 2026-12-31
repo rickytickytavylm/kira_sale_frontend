@@ -34,8 +34,11 @@
       "benefits.quote": "Иногда самый сложный шаг — не лечение, а первый честный разговор. Кира поможет понять, какой формат подходит именно вам.",
       "benefits.cta": "Подобрать помощь",
       "legal.text": "Кира не является заменой врача, не ставит диагнозы и не оказывает медицинскую услугу. Информация носит справочный и поддерживающий характер. При угрозе жизни, передозировке, психозе, суицидальных мыслях или резком ухудшении состояния необходимо срочно обратиться за медицинской помощью по телефонам <b>112</b> или <b>103</b>.",
-      "footer.privacy": "Политика конфиденциальности", "footer.terms": "Пользовательское соглашение",
-      "footer.consent": "Согласие на обработку персональных данных", "footer.refund": "О сервисе",
+      "footer.privacy": "Политика конфиденциальности", "footer.offer": "Публичная оферта",
+      "footer.consent": "Согласие на обработку персональных данных",
+      "footer.consent3": "Согласие на передачу персональных данных третьим лицам",
+      "footer.mailing": "Согласие на рекламную рассылку", "footer.terms": "Пользовательское соглашение",
+      "footer.refund": "О сервисе",
       "footer.legal": "Юридическая информация", "footer.contacts": "Контакты", "footer.disclaimer": "Медицинский дисклеймер",
       "footer.sos": "Экстренная помощь: <b>112</b> или <b>103</b>", "footer.copy": "© Онлайн-школа доктора Шурова",
       "legal.close": "Закрыть", "lead.consent.link": "Текст согласия и политика",
@@ -124,8 +127,11 @@
       "benefits.quote": "Sometimes the hardest step isn't treatment — it's the first honest conversation. Kira was created to make that conversation easier.",
       "benefits.cta": "Find help",
       "legal.text": "Kira is not a substitute for a doctor, does not diagnose and does not provide medical services. Information is advisory and supportive. In case of life-threatening situations — call <b>112</b> or <b>103</b>.",
-      "footer.privacy": "Privacy Policy", "footer.terms": "Terms of Service",
-      "footer.consent": "Data processing consent", "footer.refund": "About the service",
+      "footer.privacy": "Privacy Policy", "footer.offer": "Public offer",
+      "footer.consent": "Personal data processing consent",
+      "footer.consent3": "Consent to transfer personal data to third parties",
+      "footer.mailing": "Consent to promotional mailings", "footer.terms": "Terms of Service",
+      "footer.refund": "About the service",
       "footer.legal": "Legal information", "footer.contacts": "Contacts", "footer.disclaimer": "Medical disclaimer",
       "footer.sos": "Emergency: <b>112</b> or <b>103</b>", "footer.copy": "© Dr. Shurov Online School",
       "legal.close": "Close", "lead.consent.link": "Consent text and privacy policy",
@@ -214,8 +220,11 @@
       "benefits.quote": "Іноді найскладніший крок — не лікування, а перша чесна розмова. Кіра створена для того, щоб ця розмова стала легшою.",
       "benefits.cta": "Підібрати допомогу",
       "legal.text": "Кіра не є заміною лікаря, не ставить діагнози і не надає медичну послугу. При загрозі життю — <b>112</b> або <b>103</b>.",
-      "footer.privacy": "Політика конфіденційності", "footer.terms": "Угода користувача",
-      "footer.consent": "Згода на обробку персональних даних", "footer.refund": "Про сервіс",
+      "footer.privacy": "Політика конфіденційності", "footer.offer": "Публічна оферта",
+      "footer.consent": "Згода на обробку персональних даних",
+      "footer.consent3": "Згода на передачу персональних даних третім особам",
+      "footer.mailing": "Згода на рекламну розсилку", "footer.terms": "Угода користувача",
+      "footer.refund": "Про сервіс",
       "footer.legal": "Юридична інформація", "footer.contacts": "Контакти", "footer.disclaimer": "Медичний дисклеймер",
       "footer.sos": "Екстрена допомога: <b>112</b> або <b>103</b>", "footer.copy": "© Онлайн-школа доктора Шурова",
       "legal.close": "Закрити", "lead.consent.link": "Текст згоди та політика",
@@ -304,8 +313,11 @@
       "benefits.quote": "Czasem najtrudniejszy krok to nie leczenie, ale pierwsza szczera rozmowa. Kira powstała, żeby ją ułatwić.",
       "benefits.cta": "Dobierz pomoc",
       "legal.text": "Kira nie zastępuje lekarza, nie stawia diagnoz i nie świadczy usług medycznych. W nagłych przypadkach — <b>112</b> lub <b>103</b>.",
-      "footer.privacy": "Polityka prywatności", "footer.terms": "Regulamin",
-      "footer.consent": "Zgoda na przetwarzanie danych", "footer.refund": "O usłudze",
+      "footer.privacy": "Polityka prywatności", "footer.offer": "Oferta publiczna",
+      "footer.consent": "Zgoda na przetwarzanie danych osobowych",
+      "footer.consent3": "Zgoda na przekazanie danych osobowych podmiotom trzecim",
+      "footer.mailing": "Zgoda na mailing reklamowy", "footer.terms": "Regulamin",
+      "footer.refund": "O usłudze",
       "footer.legal": "Informacje prawne", "footer.contacts": "Kontakt", "footer.disclaimer": "Zastrzeżenie medyczne",
       "footer.sos": "Pomoc doraźna: <b>112</b> lub <b>103</b>", "footer.copy": "© Szkoła Online doktora Szurowa",
       "legal.close": "Zamknij", "lead.consent.link": "Tekst zgody i polityka prywatności",
@@ -394,8 +406,11 @@
       "benefits.quote": "A veces el paso más difícil no es el tratamiento, sino la primera conversación honesta. Kira fue creada para que esa conversación sea más fácil.",
       "benefits.cta": "Encontrar ayuda",
       "legal.text": "Kira no reemplaza a un médico, no diagnostica ni presta servicios médicos. En caso de emergencia — <b>112</b> o <b>103</b>.",
-      "footer.privacy": "Política de privacidad", "footer.terms": "Términos de servicio",
-      "footer.consent": "Consentimiento de datos", "footer.refund": "Sobre el servicio",
+      "footer.privacy": "Política de privacidad", "footer.offer": "Oferta pública",
+      "footer.consent": "Consentimiento de tratamiento de datos",
+      "footer.consent3": "Consentimiento para ceder datos a terceros",
+      "footer.mailing": "Consentimiento de envíos publicitarios", "footer.terms": "Términos de servicio",
+      "footer.refund": "Sobre el servicio",
       "footer.legal": "Información legal", "footer.contacts": "Contacto", "footer.disclaimer": "Aviso médico",
       "footer.sos": "Emergencias: <b>112</b> o <b>103</b>", "footer.copy": "© Escuela Online del Dr. Shurov",
       "legal.close": "Cerrar", "lead.consent.link": "Texto de consentimiento y política",
@@ -1676,6 +1691,7 @@
     if (openLegalId && legalSheet && legalSheet.classList.contains("open")) renderLegalDoc(openLegalId);
   };
   // Ссылка с хвостом guide — сразу в чат, без онбординга (как /start guide в Telegram).
+  const footerHash = (location.hash || "") === "#footer";
   if (GUIDE_CLICK) {
     try {
       if (!profile) profile = { who: "self", category: "addiction", concern: null, name: "" };
@@ -1684,9 +1700,13 @@
     } catch (err) {
       console.error("guide entry", err);
     }
-  } else if (chats.length || profile) {
+  } else if (!footerHash && (chats.length || profile)) {
     openChat(false);
   }
   const hashMatch = /^#legal-([a-z]+)$/.exec(location.hash || "");
   if (hashMatch) openLegal(hashMatch[1]);
+  if (footerHash) {
+    const footerEl = document.getElementById("footer");
+    if (footerEl) footerEl.scrollIntoView({ block: "start" });
+  }
 })();

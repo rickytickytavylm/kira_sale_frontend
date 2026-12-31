@@ -204,10 +204,12 @@ a { color: inherit; }
 /* ─────────── Legal / Footer ─────────── */
 .legal { max-width: 820px; margin: 40px auto 0; padding: 0 20px; scroll-margin-top: 90px; }
 .legal p { font-size: 13px; line-height: 1.6; color: var(--ink-faint); background: var(--bg-2); border: 1px solid var(--line-2); border-radius: 14px; padding: 18px 20px; }
-.footer { max-width: 1000px; margin: 56px auto 0; padding: 44px 20px 64px; border-top: 1px solid var(--line); text-align: center; }
-.footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-bottom: 22px; }
-.footer-links a { font-size: 14px; color: var(--ink-faint); text-decoration: none; }
+.footer { max-width: 1000px; margin: 56px auto 0; padding: 44px 20px 64px; border-top: 1px solid var(--line); text-align: center; scroll-margin-top: 90px; }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; margin-bottom: 22px; }
+.footer-links a { font-size: 14px; line-height: 1.4; color: var(--ink-faint); text-decoration: none; }
 .footer-links a:hover { color: var(--ink); }
+.footer-req { margin: 0 0 18px; }
+.footer-req p { font-size: 13px; line-height: 1.5; color: var(--ink-soft); margin: 0; }
 .footer-sos { font-size: 14px; color: var(--ink-soft); margin: 0 0 8px; }
 .footer-copy { font-size: 13px; color: var(--ink-faint); margin: 0; }
 .footer-copy + .footer-copy { margin-top: 6px; }
@@ -905,8 +907,10 @@ a { color: inherit; }
   .way-d { display: block; }
 
   .benefits-grid { grid-template-columns: 1fr; }
-  .footer { padding-bottom: 120px; }
-  .footer-links { gap: 8px 14px; }
+  .footer { padding: 36px 18px 120px; }
+  .footer-links { flex-direction: column; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .footer-links a { max-width: 320px; }
+  .footer-req { margin-bottom: 16px; }
 
   .tabbar { display: flex; }
   body.locked .tabbar { display: none; }
